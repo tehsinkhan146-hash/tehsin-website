@@ -1,0 +1,1 @@
+alert(" ooooo teri ki ")
